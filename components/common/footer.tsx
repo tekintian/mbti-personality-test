@@ -42,6 +42,18 @@ export default function Footer() {
             Tekin
           </Button>
         </Link>
+       &nbsp; &nbsp;&nbsp;&nbsp;项目源码 {" "}
+        <Link
+          href="https://github.com/tekintian/mbti-personality-test"
+          target="_blank"
+        >
+          <Button
+            colorScheme="primary"
+            variant="link"
+          >
+            GitHub
+          </Button>
+        </Link>
       </Text>
       <Script
           id="baidu-hm"

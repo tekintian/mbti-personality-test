@@ -19,7 +19,7 @@ export default function Nav() {
         alignItems="center"
         overflowX="hidden"
       >
-        <Link href="/">
+        <Link href="https://mbti.tekin.cn/">
           <Button
             colorScheme="black"
             variant="link"
@@ -31,10 +31,17 @@ export default function Nav() {
         </Link>
         {/* GitHub Repo stars */}
         <a
-          href="https://mbti.tekin.cn"
+          href="https://dev.tekin.cn"
           target="_blank"
           rel="noopener noreferrer"
         >
+          <Button
+            colorScheme="black"
+            variant="link"
+            fontWeight="bold"
+            textTransform="uppercase">
+              Dev
+            </Button>
         </a>
       </Flex>
       <Link href="/test/result/history">
